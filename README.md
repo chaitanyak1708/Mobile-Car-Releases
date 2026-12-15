@@ -26,8 +26,9 @@ SHA256SUMS.txt and release-metadata.json accompany every release. The app verifi
 - Separate Export progress / Restore progress actions, optional recordings and password encryption enabled by default. Use compatible cloud providers in Android's file picker or save/upload/download the archive yourself. Restore previews and verifies data into an empty library, including saved places, groups and reversible edits.
 - A video storage manager that keeps journeys when deleting recordings.
 - Optional compressed rear-camera dashcam, optional microphone audio, synchronized playback and on-demand recap video export.
-- Compact date selectors across Dashboard, Journeys and Routes; contextual tracking health and interrupted-recording recovery.
-- Swipeable Personal and Community dashboard tabs with shared date controls, pinned own rank and sync status. Choose private friend/family groups, public rankings, both, or no sharing. Select which KPIs to share; all profiles can change optional top-speed sharing in Community settings (off by default for new profiles).
+- Home has live controls, Last parked, and in-app directions. Journeys has search and review, and Routes has driving frequency, saved routes, and shared directions.
+- Swipe between Personal and Community in Insights. Find date filters, comparisons, leaderboards and Year in Drive there.
+- Choose private friend/family groups, public rankings, both, or no sharing. Select which stats to share and change optional top-speed sharing in Community settings.
 - Invite-only groups with owner controls, member removal, invite reset and a private, single-use Community recovery code for reinstalling.
 
 ## Automatic tracking
