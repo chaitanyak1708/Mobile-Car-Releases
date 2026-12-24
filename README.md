@@ -19,15 +19,16 @@ SHA256SUMS.txt and release-metadata.json accompany every release. The app verifi
 - Manual and automatic tracking; personal statistics with date filters and interactive leaderboards linking to journeys.
 - Interactive route history, journey search, dark/light/terrain maps and optional start/end markers.
 - Google Timeline import, individually estimated roads worldwide, optional Mauritius batch estimation, and manual tracing with ordered, road-snapped waypoints.
-- Smooth drive replay with speed, incident badges, custom playback speeds and a final route summary.
+- Smooth drive replay with speed, custom playback speeds and a final route summary. Tap an incident to replay the moments around it or share a short clip.
 - Editable highway and other-road review speed thresholds, with optional speed alerts.
 - Weekly/monthly comparisons, frequent route groups and counts, saved places and driving trends.
 - Search and filter history, mark passenger journeys, trim drives reversibly and combine consecutive trips with undo.
 - Separate Export progress / Restore progress actions, optional recordings and password encryption enabled by default. Use compatible cloud providers in Android's file picker or save/upload/download the archive yourself. Restore previews and verifies data into an empty library, including saved places, groups and reversible edits.
 - A video storage manager that keeps journeys when deleting recordings.
 - Optional compressed rear-camera dashcam, optional microphone audio, synchronized playback and on-demand recap video export.
-- Home has live controls, Last parked, and in-app directions. Journeys has search and review, and Routes has driving frequency, saved routes, and shared directions.
-- Swipe between Personal and Community in Insights. Find date filters, comparisons, leaderboards and Year in Drive there.
+- Home has a seven-day summary, quick destinations, live controls and Last parked. Journeys has search and review. Routes has driving frequency, saved routes, shared directions and the offline Road Atlas for Mauritius.
+- Swipe between Personal and Community in Insights. Find date filters, activity charts, comparisons, leaderboards and Year in Drive there.
+- White-and-purple light mode with automatic switching based on your Android display setting.
 - Choose private friend/family groups, public rankings, both, or no sharing. Select which stats to share and change optional top-speed sharing in Community settings.
 - Invite-only groups with owner controls, member removal, invite reset and a private, single-use Community recovery code for reinstalling.
 
