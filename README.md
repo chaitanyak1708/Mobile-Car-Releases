@@ -26,15 +26,15 @@ SHA256SUMS.txt and release-metadata.json accompany every release. The app verifi
 - Separate Export progress / Restore progress actions, optional recordings and password encryption enabled by default. Use compatible cloud providers in Android's file picker or save/upload/download the archive yourself. Restore previews and verifies data into an empty library, including saved places, groups and reversible edits.
 - A video storage manager that keeps journeys when deleting recordings.
 - Optional compressed rear-camera dashcam, optional microphone audio, synchronized playback and on-demand recap video export.
-- Home has a seven-day summary, quick destinations, live controls and Last parked. Journeys has search and review. Routes has driving frequency, saved routes, shared directions and the offline Road Atlas for Mauritius.
+- Home has a seven-day summary, a map of recent drives, quick destinations, live controls and Last parked. Routes shows route lines at island scale and individual paths as you zoom. Road Atlas has an offline district view and an expanded street map.
 - Swipe between Personal and Community in Insights. Find date filters, activity charts, comparisons, leaderboards and Year in Drive there.
-- White-and-purple light mode with automatic switching based on your Android display setting.
+- Choose white-and-purple Light, Dark, or your phone setting in Settings under Appearance. Swipe between the main tabs outside interactive maps.
 - Choose private friend/family groups, public rankings, both, or no sharing. Select which stats to share and change optional top-speed sharing in Community settings.
 - Invite-only groups with owner controls, member removal, invite reset and a private, single-use Community recovery code for reinstalling.
 
 ## Automatic tracking
 
-Complete location/activity permissions in Settings, allow background location and enable detection. On Samsung, use Unrestricted battery and remove the app from sleeping/deep-sleeping lists. Open the app again after an Android Force stop. Detection depends on Android and the activity classifier, and can miss journeys. It cannot distinguish a driver from a passenger. Background camera recording may require opening Live Drive.
+Complete location and activity permissions in Settings, allow background location, and enable detection. Journey Tracker can show you Android’s battery options when Battery Saver is on. On Samsung, use Unrestricted battery and remove the app from sleeping and deep-sleeping lists. Open the app again after an Android Force stop. Detection depends on Android and the activity classifier, and can miss journeys. Background camera recording may require opening Live Drive. Once vehicle movement is confirmed, the automatic stop wait applies to both manually and automatically started drives.
 
 ## Imported routes
 
@@ -59,5 +59,7 @@ App usage reporting is a separate optional choice, disabled until you explicitly
 After an update, a short What's new popup appears once on the first app opening outside an active drive. From v1.5.2, the GitHub updater can download a smaller patch for a matching installed public APK when it saves at least 20%. It reconstructs and verifies the complete signed APK before asking Android to install it, and falls back to a full download if needed. Installing v1.5.2 itself requires one full download; smaller downloads apply to subsequent updates. Direct downloads always provide the full APK.
 
 Share app is a standalone button at the top of Settings and shares the latest public release link.
+
+Optional setup diagnostics use a separate choice in Settings > Privacy. They report Android API level, whether automatic detection is enabled, and whether Android grants a battery optimization exemption. Only the maintainer can see the aggregate counts. You can remove these details separately.
 
 Please report bugs using Issues without posting private Timeline exports, location histories or camera footage. See each release's notes for known limitations.
