@@ -23,6 +23,7 @@ SHA256SUMS.txt and release-metadata.json accompany every release. The app verifi
 - Editable highway and other-road review speed thresholds, with optional speed alerts.
 - Weekly/monthly comparisons, frequent route groups and counts, saved places and driving trends.
 - Search and filter history, mark passenger journeys, trim drives reversibly and combine consecutive trips with undo.
+- Review possible GPS jumps and preview a reversible correction. Check past journeys for likely GPS errors in Settings.
 - Separate Export progress / Restore progress actions, optional recordings and password encryption enabled by default. Use compatible cloud providers in Android's file picker or save/upload/download the archive yourself. Restore previews and verifies data into an empty library, including saved places, groups and reversible edits.
 - A video storage manager that keeps journeys when deleting recordings.
 - Optional compressed rear-camera dashcam, optional microphone audio, synchronized playback and on-demand recap video export.
